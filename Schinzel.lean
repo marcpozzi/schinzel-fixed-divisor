@@ -1,3 +1,7 @@
+import MathDiscovery.SchinzelAllPrime
 import Exploration.SolOvernightSchinzelGlobalMaximum
 
 #print axioms SolOvernightFixedDivisor.schinzel_degreeFourteen_exact_maxima
+
+#print axioms MathDiscovery.SchinzelAllPrime.schinzel_all_prime_ratio_bound
+#print axioms MathDiscovery.SchinzelAllPrime.schinzel_unbounded_ratio

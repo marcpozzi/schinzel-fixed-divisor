@@ -1,0 +1,7 @@
+# An explicit triangular basis for simultaneous jets
+
+Let d=p³+p²+p. At a chosen point x in the projective residue plane put R_x equal to the product of its p² nonincident lines. At x it is a unit, and at every other point it has multiplicity p. Its pth power therefore supplies multiplicity p² away from x.
+
+Take two local linear chart coordinates through x, obtained by dividing independent line equations by a chart pivot. For any desired monomial of order 1≤j≤p² take the corresponding homogeneous product of j line equations. Choose one factor L. Fix any point P on L other than x. The p lines through P other than L all miss x and cover every point off L. Multiply the chosen monomial by all these p line equations and by R_x^p. At every other point we have multiplicity at least p²+1, since on L the chosen monomial already vanishes. At x the degree-j leading term is the desired monomial times a nonzero scalar. The degree cost is p³+p+j≤d.
+
+For the constant term use two such supplementary pencils, based on distinct lines L,L′ through x. Their omitted lines intersect only at x, so together they cover every other point. The degree is p³+2p≤d. In all cases multiply by the necessary power of the chart pivot to homogenize to degree d, adjusting the scalar at x. Successively fitting the jets in ascending total order gives all prescribed coefficients through order p². The constructed forms vanish to order p²+1 at every other point, so the construction works independently for all points.
