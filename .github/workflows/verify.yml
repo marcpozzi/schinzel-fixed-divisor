@@ -1,0 +1,15 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - run: lake exe cache get
+      - run: lake build Schinzel
+      - run: python3 checks/witnesses.py

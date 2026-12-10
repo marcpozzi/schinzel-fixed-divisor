@@ -1,0 +1,3 @@
+import Exploration.SolOvernightSchinzelGlobalMaximum
+
+#print axioms SolOvernightFixedDivisor.schinzel_degreeFourteen_exact_maxima
